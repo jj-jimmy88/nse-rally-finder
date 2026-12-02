@@ -537,11 +537,11 @@
 "prom_buy_date": "",
 "entry_price": 321.0,
 "entry_date": "2026-11-04",
-"days": 15,
+"days": 18,
 "peak": 21.5,
 "low": -16.1,
-"last_close": 302.8,
-"last_ret": -5.7,
+"last_close": 339.45,
+"last_ret": 5.7,
 "stop_day": 13,
 "home_run_day": null,
 "closed": false
@@ -563,16 +563,16 @@
 "prom_buy_date": "",
 "entry_price": 819.3,
 "entry_date": "2026-11-25",
-"days": 2,
-"peak": 2.0,
+"days": 5,
+"peak": 8.2,
 "low": -2.0,
-"last_close": 835.35,
-"last_ret": 2.0,
+"last_close": 886.4,
+"last_ret": 8.2,
 "stop_day": null,
 "home_run_day": null,
 "closed": false
 }
 ],
-"last_data_date": "2026-11-30",
-"updated_utc": "2026-12-01 00:06"
+"last_data_date": "2026-12-02",
+"updated_utc": "2026-12-02 09:02"
 }
