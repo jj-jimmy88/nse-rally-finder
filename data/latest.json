@@ -1,9 +1,28 @@
 {
- "last_data_date": "2026-12-09",
- "updated_utc": "2026-12-10 01:32",
- "new_signals": [],
- "candidates_today": 1,
- "symbols_with_price": 3,
- "insider_data_date": "2026-12-02",
+ "last_data_date": "2026-12-11",
+ "updated_utc": "2026-12-11 04:26",
+ "new_signals": [
+  {
+   "symbol": "MANAKSTEEL",
+   "industry": "Iron & Steel",
+   "rule": "R-A",
+   "signal_date": "2026-12-11",
+   "signal_close": 158.1,
+   "mcap": 1107,
+   "pe": 14.6,
+   "pgrowth": 300,
+   "hi250": 0.989,
+   "lo250": 3.44,
+   "r20": 32.8,
+   "r60": 37.5,
+   "gap": 0.06,
+   "prom_buy_date": "",
+   "entry_price": null,
+   "entry_date": null
+  }
+ ],
+ "candidates_today": 344,
+ "symbols_with_price": 2029,
+ "insider_data_date": "2026-12-11",
  "fundamentals_date": "2026-12-01"
 }
